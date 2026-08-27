@@ -80,7 +80,7 @@ social:
     link: https://github.com/RunxinYu
   - icon: cv
     icon_pack: ai
-    link: files/yrx_en.pdf
+    link: /files/yrx_en.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
