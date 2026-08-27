@@ -178,32 +178,11 @@ sections:
       date_format: Jan 2006
       items:
         - title: Participant
-          company: PACE Annual Conference 2023 — China's Environment & Development under Carbon Neutrality & De-globalization
-          company_url: ''
-          location: Hong Kong, China
-          date_start: '2023-08-18'
-          date_end: '2023-08-20'
-          description: ''
-        - title: Participant
-          company: The 29th Annual Conference of the European Association of Environmental and Resource Economists (EAERE)
-          company_url: ''
-          location: Leuven, Belgium
-          date_start: '2024-07-01'
-          date_end: '2024-07-04'
-          description: ''
-        - title: Participant
-          company: The Fifth Iteration of the Workshop in Environmental Economics and Data Science
-          company_url: ''
-          location: Portland, Oregon, USA
-          date_start: '2025-04-25'
-          date_end: '2025-04-26'
-          description: ''
-        - title: Participant
-          company: The 6th Workshop on Resource Security and Economic Sciences
+          company: The 7th Workshop on Resource Security and Economic Sciences
           company_url: ''
           location: Xiamen University, China
-          date_start: '2025-05-20'
-          date_end: '2025-05-21'
+          date_start: '2026-05-23'
+          date_end: '2026-05-24'
           description: ''
         - title: Participant
           company: The 25th Annual IEA-IETA-EPRI Workshop on Greenhouse Gas Emissions Trading
@@ -213,11 +192,32 @@ sections:
           date_end: '2025-12-04'
           description: ''
         - title: Participant
-          company: The 7th Workshop on Resource Security and Economic Sciences
+          company: The 6th Workshop on Resource Security and Economic Sciences
           company_url: ''
           location: Xiamen University, China
-          date_start: '2026-05-23'
-          date_end: '2026-05-24'
+          date_start: '2025-05-20'
+          date_end: '2025-05-21'
+          description: ''
+        - title: Participant
+          company: The Fifth Iteration of the Workshop in Environmental Economics and Data Science
+          company_url: ''
+          location: Portland, Oregon, USA
+          date_start: '2025-04-25'
+          date_end: '2025-04-26'
+          description: ''
+        - title: Participant
+          company: The 29th Annual Conference of the European Association of Environmental and Resource Economists (EAERE)
+          company_url: ''
+          location: Leuven, Belgium
+          date_start: '2024-07-01'
+          date_end: '2024-07-04'
+          description: ''
+        - title: Participant
+          company: PACE Annual Conference 2023 — China's Environment & Development under Carbon Neutrality & De-globalization
+          company_url: ''
+          location: Hong Kong, China
+          date_start: '2023-08-18'
+          date_end: '2023-08-20'
           description: ''
     design:
       columns: '2'
