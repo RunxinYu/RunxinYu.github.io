@@ -53,6 +53,13 @@ sections:
       date_format: 2006年1月
       items:
         - title: 主持
+          company: 国家自然科学基金青年科学基金项目（C类）
+          company_url: ''
+          location: 中国
+          date_start: '2027-01-01'
+          date_end: '2029-12-01'
+          description: 面向零碳算力的离网数据中心部署潜力与陆海协同布局研究。
+        - title: 主持
           company: 福建省自然科学基金（创新青年科学基金项目）
           company_url: ''
           location: 福建
@@ -66,6 +73,13 @@ sections:
           date_start: '2026-06-01'
           date_end: ''
           description: 全国碳市场关键机制建设的国际比较与政策启示。
+        - title: 主要参与人
+          company: 国家科技重大专项（项目编号：2025ZD1204201）
+          company_url: ''
+          location: 中国
+          date_start: '2025-09-01'
+          date_end: '2028-08-01'
+          description: 京津冀典型城市生命体代谢过程与自净技术研发及示范。
         - title: 参与
           company: 美国环保协会北京代表处
           company_url: ''

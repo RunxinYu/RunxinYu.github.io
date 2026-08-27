@@ -59,6 +59,13 @@ sections:
       date_format: Jan 2006
       items:
         - title: Principal Investigator
+          company: National Natural Science Foundation of China (Young Scientist Fund Program, Category C)
+          company_url: ''
+          location: China
+          date_start: '2027-01-01'
+          date_end: '2029-12-01'
+          description: Deployment Potential and Land–Sea Coordinated Layout of Off-grid Data Centers for Zero-carbon Computing (Grant No. 72604415).
+        - title: Principal Investigator
           company: Fujian Provincial Natural Science Foundation (Innovative Young Scientist Program)
           company_url: ''
           location: Fujian, China
@@ -72,6 +79,13 @@ sections:
           date_start: '2026-06-01'
           date_end: ''
           description: International Comparison and Policy Implications for the Key Mechanism Development of China's National Carbon Market.
+        - title: Investigator
+          company: National Science and Technology Major Project — Jing-Jin-Ji Regional Integrated Environmental Improvement (No. 2025ZD1204201)
+          company_url: ''
+          location: China
+          date_start: '2025-09-01'
+          date_end: '2028-08-01'
+          description: Metabolic Processes and Self-purification Technology R&D and Demonstration for Typical Urban Life Systems in the Jing-Jin-Ji Region.
         - title: Investigator
           company: Environmental Defense Fund (Beijing Representative Office)
           company_url: ''
