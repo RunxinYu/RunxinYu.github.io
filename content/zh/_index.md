@@ -21,24 +21,6 @@ sections:
           filename: bg-hue.svg
 
   - block: markdown
-    id: news
-    content:
-      title: 最新动态
-      text: |-
-        <ul class="news-list">
-        <li><span class="news-date">2026.09</span><span class="news-body">关于中国碳中和电力系统“土地—能源”关联的论文发表于 <a href="./publication/natsus2026/"><em>Nature Sustainability</em></a>（共同第一作者）。</span></li>
-        <li><span class="news-date">2026.06</span><span class="news-body">获<strong>第十届教育部科学研究优秀成果奖（人文社会科学）二等奖</strong>。</span></li>
-        <li><span class="news-date">2026.06</span><span class="news-body">论文 <a href="./publication/nexus2026/"><em>Desert power for the AI era</em></a> 发表于 <em>Nexus</em>（通讯作者）。</span></li>
-        <li><span class="news-date">2026.05</span><span class="news-body">论文 <a href="./publication/natenergy2026/"><em>Integrated planning of net-zero power systems for all</em></a> 发表于 <em>Nature Energy</em>。</span></li>
-        <li><span class="news-date">2026</span><span class="news-body">获批国家自然科学基金青年科学基金项目（C类），以及福建省、厦门市自然科学基金项目。</span></li>
-        <li><span class="news-date">2026</span><span class="news-body">入选福建省高层次人才（C类）、厦门市高层次人才（C类）。</span></li>
-        <li><span class="news-date">2026.03</span><span class="news-body">关于林业碳汇动态事后基线的论文发表于 <a href="./publication/est2026/"><em>Environmental Science &amp; Technology</em></a>。</span></li>
-        <li><span class="news-date">2025.11</span><span class="news-body">加入中国科学院城市环境研究所，任助理研究员。</span></li>
-        </ul>
-    design:
-      columns: '2'
-
-  - block: markdown
     id: research
     content:
       title: 研究方向

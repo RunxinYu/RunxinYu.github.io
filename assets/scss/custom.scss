@@ -1,29 +1,5 @@
 // ---------- Custom styles for runxin.xyz ----------
 
-// News list
-.news-list {
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-}
-.news-list li {
-  display: flex;
-  gap: 1.1rem;
-  padding: 0.65rem 0;
-  border-bottom: 1px solid rgba(127, 127, 127, 0.15);
-  line-height: 1.55;
-}
-.news-list li:last-child { border-bottom: none; }
-.news-date {
-  flex: 0 0 5.2rem;
-  font-weight: 600;
-  font-size: 0.85em;
-  color: var(--primary, #1565c0);
-  padding-top: 0.15rem;
-  white-space: nowrap;
-}
-.news-body { flex: 1; }
-
 // Research theme cards
 .research-grid {
   display: grid;
@@ -65,8 +41,3 @@
 #featured-pub .pub-list-item { margin-bottom: 0.9rem; line-height: 1.55; }
 #featured-pub .section-subheading a,
 #featured-pub .col-12 > p > a { font-weight: 600; }
-
-@media (max-width: 576px) {
-  .news-list li { flex-direction: column; gap: 0.15rem; }
-  .news-date { flex: 0 0 auto; }
-}

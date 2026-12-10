@@ -21,24 +21,6 @@ sections:
           filename: bg-hue.svg
 
   - block: markdown
-    id: news
-    content:
-      title: News
-      text: |-
-        <ul class="news-list">
-        <li><span class="news-date">Sep 2026</span><span class="news-body">Our paper on the land–energy nexus of China's carbon-neutral power system is published in <a href="./publication/natsus2026/"><em>Nature Sustainability</em></a> (co-first author).</span></li>
-        <li><span class="news-date">Jun 2026</span><span class="news-body">Received the <strong>Second Prize of the 10th Ministry of Education Award for Outstanding Achievements in Scientific Research (Humanities and Social Sciences)</strong>.</span></li>
-        <li><span class="news-date">Jun 2026</span><span class="news-body"><a href="./publication/nexus2026/"><em>Desert power for the AI era</em></a> is published in <em>Nexus</em> (corresponding author).</span></li>
-        <li><span class="news-date">May 2026</span><span class="news-body"><a href="./publication/natenergy2026/"><em>Integrated planning of net-zero power systems for all</em></a> is published in <em>Nature Energy</em>.</span></li>
-        <li><span class="news-date">2026</span><span class="news-body">Awarded the NSFC Young Scientists Fund (Category C), plus grants from the Fujian Provincial and Xiamen Natural Science Foundations.</span></li>
-        <li><span class="news-date">2026</span><span class="news-body">Recognized as a Fujian Provincial and Xiamen Municipal High-Level Talent (Category C).</span></li>
-        <li><span class="news-date">Mar 2026</span><span class="news-body">Our work on dynamic ex-post baselines for forest carbon offsets is published in <a href="./publication/est2026/"><em>Environmental Science &amp; Technology</em></a>.</span></li>
-        <li><span class="news-date">Nov 2025</span><span class="news-body">Joined the Institute of Urban Environment, Chinese Academy of Sciences, as an Assistant Professor.</span></li>
-        </ul>
-    design:
-      columns: '2'
-
-  - block: markdown
     id: research
     content:
       title: Research
