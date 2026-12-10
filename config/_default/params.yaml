@@ -15,11 +15,11 @@ appearance:
 
 marketing:
   seo:
-    site_type: Organization
+    site_type: Person
     local_business_type: ''
     org_name: ''
-    description: 'A highly-customizable Hugo research group theme powered by Wowchemy website builder.'
-    twitter: 'GetResearchDev'
+    description: 'Runxin Yu is an Assistant Professor at the Institute of Urban Environment, Chinese Academy of Sciences, working on sustainable AI, climate policy, carbon markets and low-carbon energy transitions.'
+    twitter: ''
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -45,7 +45,7 @@ header:
 
 footer:
   copyright:
-    notice: '© {year} Runxin Yu All Reserved.'
+    notice: '© {year} Runxin Yu. All rights reserved.'
     license:
       enable: false
       allow_derivatives: false

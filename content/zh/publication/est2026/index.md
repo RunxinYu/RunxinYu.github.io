@@ -6,7 +6,7 @@ authors:
 - Shize Qin
 - Da Zhang
 date: "2026-03-01T00:00:00Z"
-doi: ""
+doi: "10.1021/acs.est.5c11387"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2026-03-01T00:00:00Z"
@@ -32,7 +32,7 @@ featured: true
 # links:
 # - name: ""
 #   url: ""
-url_pdf: https://pubs.acs.org/doi/10.1021/acs.est.5c00615
+url_pdf: https://pubs.acs.org/doi/10.1021/acs.est.5c11387
 url_code: ''
 url_dataset: ''
 url_poster: ''
@@ -44,7 +44,7 @@ url_video: ''
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
 image:
-  caption: '图片来源：[**Unsplash**](https://unsplash.com/photos/baj_eEZ8Ggw)'
+  caption: ''
   focal_point: ""
   preview_only: false
 
@@ -52,7 +52,7 @@ image:
 projects: []
 
 # Slides (optional).
-slides: example
+slides: ""
 ---
 
 {{% callout note %}}

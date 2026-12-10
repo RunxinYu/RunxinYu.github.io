@@ -30,7 +30,7 @@ sections:
           location: 美国伯克利
           date_start: '2024-12-01'
           date_end: '2025-06-01'
-          description: 合作导师为戴凡老师与 Daniel Farber 教授。围绕中国与加州碳市场及碳抵消机制开展比较研究。
+          description: 围绕中国与加州碳市场及碳抵消机制开展比较研究。
         - title: 研究员（专班核心成员）
           company: 中华人民共和国生态环境部
           company_url: ''
@@ -215,4 +215,30 @@ sections:
           description: ''
     design:
       columns: '2'
+
+  - block: accomplishments
+    id: honors
+    content:
+      title: 奖项与荣誉
+      date_format: "2006"
+      items:
+        - title: 第十届教育部科学研究优秀成果奖（人文社会科学）著作论文奖二等奖
+          organization: 中华人民共和国教育部（省部级）
+          date_start: '2026-06-17'
+          description: '获奖成果《绿色低碳发展转型中的关键管理科学问题与政策研究》（科学出版社，2023），主要完成人之一。'
+        - title: 华人产业生态学会（CSIE）2025年度学术新人奖
+          organization: 华人产业生态学会
+          date_start: '2025-12-01'
+          description: ''
+        - title: 福建省高层次人才（C类）
+          organization: 福建省
+          date_start: '2026-01-01'
+          description: ''
+        - title: 厦门市高层次人才（C类）
+          organization: 厦门市
+          date_start: '2026-01-01'
+          description: ''
+    design:
+      columns: '2'
+
 ---

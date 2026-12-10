@@ -21,7 +21,7 @@ summary:
 
 tags:
 - China, National carbon market, Emissions trading
-featured: true
+featured: false
 
 url_pdf: ''
 url_code: ''
@@ -33,13 +33,13 @@ url_source: ''
 url_video: ''
 
 image:
-  caption: '图片来源：[**Unsplash**](https://unsplash.com/photos/jdD8gXaTZsc)'
+  caption: ''
   focal_point: ""
   preview_only: false
 
 projects: []
 
-slides: example
+slides: ""
 ---
 
 {{% callout note %}}

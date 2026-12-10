@@ -96,8 +96,8 @@ highlight_name: false
 
 ---
 
-I am an Assistant Professor at the Institute of Urban Environment, Chinese Academy of Sciences (IUE-CAS). I received my Ph.D. in Management Science and Engineering from the Institute of Energy, Environment and Economy, Tsinghua University in 2025, under the supervision of Prof. Xiliang Zhang. From December 2024 to June 2025, I was a Visiting Scholar at the California-China Climate Institute, University of California, Berkeley, hosted by Fan Dai and Daniel Farber.
+I am an Assistant Professor at the Institute of Urban Environment, Chinese Academy of Sciences (IUE-CAS). I received my Ph.D. in Management Science and Engineering from the Institute of Energy, Environment and Economy, Tsinghua University in 2025, under the supervision of Prof. Xiliang Zhang. From December 2024 to June 2025, I was a Visiting Scholar at the California-China Climate Institute, University of California, Berkeley.
 
 My research spans sustainable AI, climate policy, low-carbon energy transition, and resource and environmental economics. I have conducted in-depth analyses of core components of carbon market design, including cap-setting rules, sectoral coverage, allowance allocation, and market stability, and have contributed to the development of China's carbon market through academic publications, public research reports, and policy briefs. My research also covers voluntary carbon markets, such as forestry carbon offsets, as well as inclusive decarbonization mechanisms represented by personal carbon accounts. Currently, I am actively engaged in research on the sustainability of artificial intelligence, with a particular focus on AI energy utilization strategies and the climatic impact effects of AI systems.
 
-My latest CV can be found via the left icon.
+My CV is available [here](/files/yrx_en.pdf). I am always happy to hear from students and collaborators interested in AI and energy, carbon markets, or carbon offsets — feel free to [email me](mailto:runxinyu@outlook.com).

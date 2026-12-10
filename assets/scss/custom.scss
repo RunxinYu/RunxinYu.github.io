@@ -1,0 +1,72 @@
+// ---------- Custom styles for runxin.xyz ----------
+
+// News list
+.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.news-list li {
+  display: flex;
+  gap: 1.1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.15);
+  line-height: 1.55;
+}
+.news-list li:last-child { border-bottom: none; }
+.news-date {
+  flex: 0 0 5.2rem;
+  font-weight: 600;
+  font-size: 0.85em;
+  color: var(--primary, #1565c0);
+  padding-top: 0.15rem;
+  white-space: nowrap;
+}
+.news-body { flex: 1; }
+
+// Research theme cards
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.4rem;
+  margin-top: 0.5rem;
+}
+.research-card {
+  border: 1px solid rgba(127, 127, 127, 0.18);
+  border-radius: 12px;
+  padding: 1.5rem 1.5rem 1.1rem;
+  background: rgba(127, 127, 127, 0.035);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.research-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+.research-card h3 {
+  font-size: 1.15rem;
+  margin: 0.6rem 0 0.6rem;
+}
+.research-card p { font-size: 0.95rem; line-height: 1.6; }
+.research-icon {
+  width: 2.6rem; height: 2.6rem;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  background: rgba(21, 101, 192, 0.1);
+  color: var(--primary, #1565c0);
+  font-size: 1.15rem;
+}
+.research-refs {
+  font-size: 0.8rem !important;
+  opacity: 0.75;
+  margin-bottom: 0;
+}
+
+// Selected publications: tighter citation list
+#featured-pub .pub-list-item { margin-bottom: 0.9rem; line-height: 1.55; }
+#featured-pub .section-subheading a,
+#featured-pub .col-12 > p > a { font-weight: 600; }
+
+@media (max-width: 576px) {
+  .news-list li { flex-direction: column; gap: 0.15rem; }
+  .news-date { flex: 0 0 auto; }
+}

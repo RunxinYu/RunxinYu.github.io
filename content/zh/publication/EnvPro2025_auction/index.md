@@ -34,13 +34,13 @@ url_source: ''
 url_video: ''
 
 image:
-  caption: '图片来源：[**Unsplash**](https://unsplash.com/photos/jdD8gXaTZsc)'
+  caption: ''
   focal_point: ""
   preview_only: false
 
 projects: []
 
-slides: example
+slides: ""
 ---
 
 {{% callout note %}}

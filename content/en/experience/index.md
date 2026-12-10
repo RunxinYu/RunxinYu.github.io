@@ -35,7 +35,7 @@ sections:
           location: Berkeley, CA, USA
           date_start: '2024-12-01'
           date_end: '2025-06-01'
-          description: Hosted by Fan Dai and Daniel Farber. Comparative research on China-California carbon market and offset program design.
+          description: Comparative research on China-California carbon market and offset program design.
         - title: Researcher (Special Task Force Member)
           company: Ministry of Ecology and Environment of the People's Republic of China
           company_url: ''
@@ -221,4 +221,30 @@ sections:
           description: ''
     design:
       columns: '2'
+
+  - block: accomplishments
+    id: honors
+    content:
+      title: Honors & Awards
+      date_format: "2006"
+      items:
+        - title: Second Prize, Ministry of Education Award for Outstanding Achievements in Scientific Research (Humanities and Social Sciences)
+          organization: Ministry of Education of China (10th edition, provincial/ministerial level)
+          date_start: '2026-06-17'
+          description: 'For the monograph <em>Key Management Science Issues and Policy Research in the Green and Low-Carbon Development Transition</em> (Science Press, 2023); one of the main contributors.'
+        - title: Academic Newcomer Award (2025)
+          organization: Chinese Society for Industrial Ecology (CSIE)
+          date_start: '2025-12-01'
+          description: ''
+        - title: Fujian Provincial High-Level Talent (Category C)
+          organization: Fujian Province
+          date_start: '2026-01-01'
+          description: ''
+        - title: Xiamen Municipal High-Level Talent (Category C)
+          organization: Xiamen
+          date_start: '2026-01-01'
+          description: ''
+    design:
+      columns: '2'
+
 ---
