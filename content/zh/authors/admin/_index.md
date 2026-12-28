@@ -80,7 +80,7 @@ social:
     link: https://github.com/RunxinYu
   - icon: cv
     icon_pack: ai
-    link: /files/yrx_en.pdf
+    link: https://runxin.xyz/files/yrx_zh.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
@@ -94,4 +94,4 @@ highlight_name: false
 
 我的研究涵盖可持续人工智能、气候政策、能源低碳转型，以及资源与环境经济学。在碳市场制度设计方面，我围绕总量设定规则、行业覆盖、配额分配以及市场稳定机制等核心问题开展了深入分析，并通过学术论文、公开研究报告及政策咨询报告，持续支持中国碳市场的建设。研究还覆盖自愿性碳市场（如林业碳汇）以及以个人碳账户为代表的普惠型减碳机制。目前我正在积极开展人工智能可持续发展方向的研究，重点关注人工智能的能源使用策略以及人工智能系统的气候影响效应。
 
-最新简历请见[这里](/files/yrx_en.pdf)。欢迎对人工智能与能源、碳市场、碳抵消等方向感兴趣的同学和合作者[邮件联系](mailto:runxinyu@outlook.com)。
+下载[中文简历](/files/yrx_zh.pdf)或[英文简历](/files/yrx_en.pdf)。欢迎对人工智能与能源、碳市场、碳抵消等方向感兴趣的同学和合作者[邮件联系](mailto:runxinyu@outlook.com)。

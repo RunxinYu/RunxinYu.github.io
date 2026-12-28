@@ -43,5 +43,5 @@ zh:
         url: experience
         weight: 200
       - name: 简历
-        url: files/yrx_en.pdf
+        url: https://runxin.xyz/files/yrx_zh.pdf
         weight: 300

@@ -57,7 +57,7 @@ sections:
         folders:
           - publication
         featured_only: true
-      count: 8
+      count: 9
     design:
       columns: '2'
       view: citation
@@ -84,6 +84,14 @@ sections:
           organization: 厦门市
           date_start: '2026-01-01'
           description: ''
+        - title: 中国石油科学2025年度十佳论文
+          organization: 《石油科学通报》编委会
+          date_start: '2025-01-01'
+          url: '/zh/publication/jmw2021/'
+        - title: 优秀论文
+          organization: 《管理世界》
+          date_start: '2021-01-01'
+          url: '/zh/publication/jmw2021/'
     design:
       columns: '2'
 ---
