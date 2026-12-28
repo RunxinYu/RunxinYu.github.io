@@ -43,5 +43,5 @@ zh:
         url: experience
         weight: 200
       - name: 简历
-        url: https://runxin.xyz/files/yrx_zh.pdf
+        url: ../files/yrx_zh.pdf  # relLangURL prepends /zh/ to menu links.
         weight: 300
