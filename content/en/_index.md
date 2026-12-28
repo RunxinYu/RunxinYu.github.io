@@ -84,14 +84,6 @@ sections:
           organization: Xiamen
           date_start: '2026-01-01'
           description: ''
-        - title: Top Ten Papers in Petroleum Science in China
-          organization: Editorial Board of Petroleum Science Bulletin
-          date_start: '2025-01-01'
-          url: '/publication/jmw2021/'
-        - title: Outstanding Paper Award
-          organization: Management World
-          date_start: '2021-01-01'
-          url: '/publication/jmw2021/'
     design:
       columns: '2'
 ---
