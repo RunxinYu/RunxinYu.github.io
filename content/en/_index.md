@@ -68,14 +68,16 @@ sections:
       title: Honors & Awards
       date_format: "2006"
       items:
-        - title: Second Prize, Ministry of Education Award for Outstanding Achievements in Scientific Research (Humanities and Social Sciences)
-          organization: Ministry of Education of China (10th edition, provincial/ministerial level)
+        - title: Second Prize, 10th Humanities and Social Sciences Research Awards
+          organization: Ministry of Education of China
           date_start: '2026-06-17'
-          description: 'For the monograph <em>Key Management Science Issues and Policy Research in the Green and Low-Carbon Development Transition</em> (Science Press, 2023); one of the main contributors.'
         - title: Academic Newcomer Award (2025)
           organization: Chinese Society for Industrial Ecology (CSIE)
           date_start: '2025-12-01'
           description: ''
+        - title: Xie Zhenhua Global Practice Scholarship
+          organization: Tsinghua University
+          date_start: '2025-01-01'
         - title: Fujian Provincial High-Level Talent (Category C)
           organization: Fujian Province
           date_start: '2026-01-01'
